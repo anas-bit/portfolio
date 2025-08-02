@@ -1,0 +1,23 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://anasabid.dev/sitemap.xml
+
+# Allow search engines to crawl all content
+Crawl-delay: 1
+
+# Important pages for SEO
+Allow: /
+Allow: /about
+Allow: /projects
+Allow: /contact
+
+# Block unnecessary files
+Disallow: /src/
+Disallow: /node_modules/
+Disallow: /*.json$
+Disallow: /*.config.js$
+Disallow: /vite.config.js
+Disallow: /package.json
+Disallow: /package-lock.json
