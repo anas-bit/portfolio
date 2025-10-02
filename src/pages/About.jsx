@@ -36,7 +36,7 @@ const About = () => {
   const frontendSkills = ['React', 'HTML', 'CSS', 'JavaScript', 'jQuery', 'Bootstrap', 'Tailwind CSS']
   const backendSkills = ['PHP', 'Laravel', 'Node.js', 'Express.js', 'C#', '.NET']
   const databaseSkills = ['MySQL', 'PostgreSQL', 'Firebase', 'MongoDB']
-  const mobileSkills = ['Flutter', 'Dart', 'Android Development']
+  const mobileSkills = ['React Native', 'Progressive Web Apps', 'Responsive Design']
   const devopsSkills = ['Docker', 'Microservices', 'Git', 'API Development']
 
   return (
@@ -205,8 +205,8 @@ const About = () => {
             </div>
             
             <div className="border-l-2 border-green-200 pl-4">
-              <h3 className="font-semibold text-gray-900">Mobile Development</h3>
-              <p className="text-sm text-gray-700">Built cross-platform mobile applications using Flutter and modern frameworks</p>
+              <h3 className="font-semibold text-gray-900">React Development</h3>
+              <p className="text-sm text-gray-700">Built modern web applications using React and full-stack JavaScript frameworks</p>
             </div>
             
             <div className="border-l-2 border-green-200 pl-4">
@@ -268,7 +268,7 @@ const About = () => {
             <div>
               <h3 className="text-lg font-semibold text-gray-900 mb-4 flex items-center">
                 <div className="w-3 h-3 bg-orange-500 rounded-full mr-2"></div>
-                Mobile Development
+                Modern Web Development
               </h3>
               <div className="flex flex-wrap gap-2">
                 {mobileSkills.map((skill) => (

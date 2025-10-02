@@ -43,7 +43,7 @@ const Home = () => {
     { name: "Node.js & Express", level: 85, icon: Server },
     { name: "React & Frontend", level: 80, icon: Code2 },
     { name: "Database (PostgreSQL, MySQL)", level: 85, icon: Database },
-    { name: "Flutter Development", level: 75, icon: Smartphone },
+    { name: "React Development", level: 75, icon: Smartphone },
     { name: "Docker & Microservices", level: 80, icon: Brain },
     { name: "C# & .NET", level: 70, icon: Target },
     { name: "API Development", level: 90, icon: Server }
@@ -60,7 +60,7 @@ const Home = () => {
       title: "Software Developer",
       company: "VativeApps",
       duration: "2022 - Nov 2022",
-      description: "Developing robust backend services and APIs using PHP, Laravel, and Node.js. Working on mobile app development with Flutter and creating scalable web applications."
+      description: "Developing robust backend services and APIs using PHP, Laravel, and Node.js. Building modern web applications with React and creating scalable full-stack solutions."
     },
     {
       title: "Software Developer",
@@ -108,9 +108,9 @@ const Home = () => {
       status: "Live"
     },
     {
-      title: "Flutter Mobile Apps",
-      description: "Cross-platform mobile applications with modern UI/UX design, Firebase integration, and real-time functionality.",
-      tech: ["Flutter", "Dart", "Firebase", "Android"],
+      title: "React Web Applications",
+      description: "Modern full-stack web applications with responsive UI/UX design, state management, and real-time functionality.",
+      tech: ["React", "Node.js", "PostgreSQL", "Tailwind CSS"],
       status: "Live"
     }
   ]
@@ -173,14 +173,14 @@ const Home = () => {
             <div className="h-px bg-gradient-to-r from-transparent via-blue-500 to-transparent w-16"></div>
           </motion.div>
           
-          <motion.p 
+          <motion.p
             className="text-xl md:text-2xl text-gray-700 mb-10 leading-relaxed max-w-4xl mx-auto font-medium"
             variants={itemVariants}
           >
-            Senior Software Developer and Technical Manager specializing in <span className="text-blue-600 font-semibold">PHP Laravel</span>, 
-            <span className="text-indigo-600 font-semibold"> Node.js</span>, and <span className="text-purple-600 font-semibold">Flutter development</span>. 
+            Senior Software Developer and Technical Manager specializing in <span className="text-blue-600 font-semibold">PHP Laravel</span>,
+            <span className="text-indigo-600 font-semibold"> Node.js</span>, and <span className="text-purple-600 font-semibold">React development</span>.
             <br className="hidden md:block" />
-            Expert in backend API development, microservices architecture, and full-stack web solutions with 3+ years of professional experience.
+            Expert in backend API development, microservices architecture, and modern full-stack web solutions with 3+ years of professional experience.
           </motion.p>
           
           <motion.div 
@@ -248,14 +248,14 @@ const Home = () => {
           <div className="lg:col-span-2">
             <div className="bg-gradient-to-br from-white to-blue-50 p-10 rounded-2xl shadow-xl border border-blue-100 hover:shadow-2xl transition-all duration-500">
               <p className="text-xl text-gray-700 leading-relaxed mb-8 font-medium">
-                I'm a passionate <span className="text-blue-600 font-semibold">Technical Manager and Senior Software Developer</span> with 3+ years of professional experience in 
-                <span className="text-indigo-600 font-semibold"> backend API development</span>, <span className="text-purple-600 font-semibold">mobile app development</span>, and 
-                <span className="text-blue-600 font-semibold"> enterprise web applications</span>. Expert in <span className="text-green-600 font-semibold">PHP Laravel framework</span>, 
-                <span className="text-red-600 font-semibold"> Node.js</span>, and <span className="text-orange-600 font-semibold">Flutter cross-platform development</span>.
+                I'm a passionate <span className="text-blue-600 font-semibold">Technical Manager and Senior Software Developer</span> with 3+ years of professional experience in
+                <span className="text-indigo-600 font-semibold"> backend API development</span>, <span className="text-purple-600 font-semibold">React web development</span>, and
+                <span className="text-blue-600 font-semibold"> enterprise web applications</span>. Expert in <span className="text-green-600 font-semibold">PHP Laravel framework</span>,
+                <span className="text-red-600 font-semibold"> Node.js</span>, and <span className="text-orange-600 font-semibold">React full-stack development</span>.
               </p>
               <p className="text-xl text-gray-700 leading-relaxed font-medium">
-                Proficient in <span className="text-green-600 font-semibold">microservices architecture</span>, <span className="text-red-600 font-semibold">database design (PostgreSQL, MySQL)</span>, 
-                <span className="text-orange-600 font-semibold"> Docker containerization</span>, and <span className="text-blue-600 font-semibold">RESTful API development</span>. 
+                Proficient in <span className="text-green-600 font-semibold">microservices architecture</span>, <span className="text-red-600 font-semibold">database design (PostgreSQL, MySQL)</span>,
+                <span className="text-orange-600 font-semibold"> Docker containerization</span>, and <span className="text-blue-600 font-semibold">RESTful API development</span>.
                 Software Engineering graduate from Aptech SFC Learning Centre with expertise in modern development practices and team leadership.
               </p>
             </div>
@@ -406,7 +406,7 @@ const Home = () => {
       >
         <h2 className="text-3xl font-bold text-white mb-6">Ready to Build Something Amazing?</h2>
         <p className="text-xl text-blue-100 mb-8 max-w-2xl mx-auto">
-          Let's collaborate on your next project. I specialize in backend development, API creation, and mobile app development.
+          Let's collaborate on your next project. I specialize in backend development, API creation, and modern React web applications.
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
           <Link 
