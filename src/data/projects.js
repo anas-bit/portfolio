@@ -96,7 +96,7 @@ export const projects = [
       "Real-time messaging and administration"
     ],
     "detail": "An Express API supporting fundraising, users, transactions and chat. The codebase includes payment integrations and a separate administration application.",
-    "featured": true
+    "featured": false
   },
   {
     "id": "velocity",
@@ -120,7 +120,8 @@ export const projects = [
     "detail": "A Next.js application with a shared dashboard shell and dedicated screens for the sales workflow. The supplied screenshot shows the product dashboard with illustrative data.",
     "image": "/projects/velocity.png",
     "imageKind": "screenshot",
-    "imageAlt": "Velocity CRM performance overview screenshot"
+    "imageAlt": "Velocity CRM performance overview screenshot",
+    "featured": true
   },
   {
     "id": "sentinel",
@@ -190,7 +191,8 @@ export const projects = [
     "detail": "The QG-POS, pos-live and pos-test folders represent versions of the same business platform. They are presented together here, with a supplied dashboard screenshot showing the operational interface.",
     "image": "/projects/qg-pos.png",
     "imageKind": "screenshot",
-    "imageAlt": "Qadri Group POS dashboard with orders and product summaries"
+    "imageAlt": "Qadri Group POS dashboard with orders and product summaries",
+    "featured": true
   },
   {
     "id": "bepro",
